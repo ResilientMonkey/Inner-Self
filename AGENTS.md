@@ -1,0 +1,4 @@
+- Use Python 3 (not PowerShell 5.1) for all file, JSON, and data-processing scripts.
+- Never overwrite baseline files; always write to a new versioned output file and print a before/after summary and audit count.
+- Always assert expected counts and fail loudly if any check misses.
+- Use git diff to review changes before committing.
